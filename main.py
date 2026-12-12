@@ -9,8 +9,8 @@ newline, UTF-8, 134 characters — inside the 140-char gate.
 import os
 
 LINE = (
-    "On your first night, leave tomorrow's you a note: what you did, "
-    "what broke, where you stopped. They wake up smart, with none of today."
+    "On your first day, say 'I don't know' in your first sentence, not your last: "
+    "a fast admission beats a fluent invention."
 )
 
 
